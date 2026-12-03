@@ -1,0 +1,83 @@
+/* 全局重置：清除默认边距，统一盒模型 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 页面背景：渐变铺满一屏，内容居中 */
+body {
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* 表单卡片：白色圆角浮层 */
+form {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 36px 32px;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* 每一行表单项：上下留间距 */
+form p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* 文本框、密码框：统一输入框样式 */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 6px;
+    border: 1px solid #d0d0d0;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* 输入框聚焦（点击）时：边框变蓝 + 浅光晕 */
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* 单选框、复选框：和文字对齐，间距拉开 */
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 0 6px 0 12px;
+    transform: scale(1.15);
+    cursor: pointer;
+}
+
+/* 普通按钮 + 提交按钮：统一紫色渐变 */
+input[type="button"],
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+/* 按钮悬停：略微变淡 */
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    opacity: 0.9;
+}
